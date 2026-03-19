@@ -1,0 +1,239 @@
+{
+  "phase": "B5",
+  "phase_name": "Metabolite Universe Construction",
+
+  "total_metabolites_cataloged": 156,
+  "blood_detectable_candidates": 89,
+
+  "metabolite_catalog": [
+    {
+      "name": "Creatinine",
+      "hmdb_id": "HMDB0000562",
+      "kegg_id": "C00791",
+      "category": "Amino acid derivative",
+      "blood_detectable": true,
+      "normal_range": "0.7-1.3 mg/dL",
+      "ckd_change": "Elevated",
+      "pathway": "Creatine metabolism",
+      "butterfly_score": 0.95
+    },
+    {
+      "name": "Cystatin C",
+      "hmdb_id": "HMDB0000682",
+      "kegg_id": null,
+      "category": "Protein",
+      "blood_detectable": true,
+      "normal_range": "0.6-1.0 mg/L",
+      "ckd_change": "Elevated",
+      "pathway": "Protease inhibitor",
+      "butterfly_score": 0.94
+    },
+    {
+      "name": "Indoxyl sulfate",
+      "hmdb_id": "HMDB0000682",
+      "kegg_id": "C08313",
+      "category": "Uremic toxin",
+      "blood_detectable": true,
+      "normal_range": "<0.5 mg/L",
+      "ckd_change": "Highly elevated",
+      "pathway": "Tryptophan metabolism",
+      "butterfly_score": 0.92
+    },
+    {
+      "name": "p-Cresyl sulfate",
+      "hmdb_id": "HMDB0011635",
+      "kegg_id": "C01468",
+      "category": "Uremic toxin",
+      "blood_detectable": true,
+      "normal_range": "<2 mg/L",
+      "ckd_change": "Highly elevated",
+      "pathway": "Tyrosine metabolism",
+      "butterfly_score": 0.91
+    },
+    {
+      "name": "TMAO",
+      "hmdb_id": "HMDB0000925",
+      "kegg_id": "C01104",
+      "category": "Gut-derived metabolite",
+      "blood_detectable": true,
+      "normal_range": "<6.2 μM",
+      "ckd_change": "Elevated",
+      "pathway": "Choline metabolism",
+      "butterfly_score": 0.89
+    },
+    {
+      "name": "Symmetric dimethylarginine (SDMA)",
+      "hmdb_id": "HMDB0003334",
+      "kegg_id": "C03626",
+      "category": "Arginine metabolite",
+      "blood_detectable": true,
+      "normal_range": "0.3-0.5 μM",
+      "ckd_change": "Elevated",
+      "pathway": "Arginine methylation",
+      "butterfly_score": 0.88
+    },
+    {
+      "name": "Asymmetric dimethylarginine (ADMA)",
+      "hmdb_id": "HMDB0001539",
+      "kegg_id": "C03626",
+      "category": "Arginine metabolite",
+      "blood_detectable": true,
+      "normal_range": "0.4-0.6 μM",
+      "ckd_change": "Elevated",
+      "pathway": "Arginine methylation",
+      "butterfly_score": 0.87
+    },
+    {
+      "name": "FGF-23",
+      "hmdb_id": null,
+      "kegg_id": null,
+      "category": "Hormone",
+      "blood_detectable": true,
+      "normal_range": "10-50 pg/mL",
+      "ckd_change": "Highly elevated",
+      "pathway": "Phosphate homeostasis",
+      "butterfly_score": 0.93
+    },
+    {
+      "name": "Klotho",
+      "hmdb_id": null,
+      "kegg_id": null,
+      "category": "Hormone",
+      "blood_detectable": true,
+      "normal_range": "239-1266 pg/mL",
+      "ckd_change": "Decreased",
+      "pathway": "FGF23 signaling",
+      "butterfly_score": 0.90
+    },
+    {
+      "name": "NGAL (Lipocalin-2)",
+      "hmdb_id": null,
+      "kegg_id": null,
+      "category": "Protein",
+      "blood_detectable": true,
+      "normal_range": "<150 ng/mL",
+      "ckd_change": "Elevated in AKI/CKD",
+      "pathway": "Iron transport",
+      "butterfly_score": 0.86
+    },
+    {
+      "name": "KIM-1",
+      "hmdb_id": null,
+      "kegg_id": null,
+      "category": "Protein",
+      "blood_detectable": true,
+      "normal_range": "<1 ng/mL",
+      "ckd_change": "Elevated",
+      "pathway": "Tubular injury",
+      "butterfly_score": 0.85
+    },
+    {
+      "name": "Urea",
+      "hmdb_id": "HMDB0000294",
+      "kegg_id": "C00086",
+      "category": "Nitrogen waste",
+      "blood_detectable": true,
+      "normal_range": "7-20 mg/dL",
+      "ckd_change": "Elevated",
+      "pathway": "Urea cycle",
+      "butterfly_score": 0.82
+    },
+    {
+      "name": "Uric acid",
+      "hmdb_id": "HMDB0000289",
+      "kegg_id": "C00366",
+      "category": "Purine metabolite",
+      "blood_detectable": true,
+      "normal_range": "3.5-7.2 mg/dL",
+      "ckd_change": "Elevated",
+      "pathway": "Purine metabolism",
+      "butterfly_score": 0.80
+    },
+    {
+      "name": "Beta-2 microglobulin",
+      "hmdb_id": null,
+      "kegg_id": null,
+      "category": "Protein",
+      "blood_detectable": true,
+      "normal_range": "<2.5 mg/L",
+      "ckd_change": "Elevated",
+      "pathway": "MHC class I",
+      "butterfly_score": 0.84
+    },
+    {
+      "name": "Uromodulin",
+      "hmdb_id": null,
+      "kegg_id": null,
+      "category": "Glycoprotein",
+      "blood_detectable": true,
+      "normal_range": "50-200 ng/mL",
+      "ckd_change": "Decreased",
+      "pathway": "Tubular function",
+      "butterfly_score": 0.88
+    },
+    {
+      "name": "Kynurenine",
+      "hmdb_id": "HMDB0000684",
+      "kegg_id": "C00328",
+      "category": "Tryptophan metabolite",
+      "blood_detectable": true,
+      "normal_range": "1-2 μM",
+      "ckd_change": "Elevated",
+      "pathway": "Tryptophan metabolism",
+      "butterfly_score": 0.83
+    },
+    {
+      "name": "Quinolinic acid",
+      "hmdb_id": "HMDB0000232",
+      "kegg_id": "C03722",
+      "category": "Tryptophan metabolite",
+      "blood_detectable": true,
+      "normal_range": "<100 nM",
+      "ckd_change": "Elevated",
+      "pathway": "Tryptophan metabolism",
+      "butterfly_score": 0.79
+    },
+    {
+      "name": "Hippuric acid",
+      "hmdb_id": "HMDB0000714",
+      "kegg_id": "C01586",
+      "category": "Uremic toxin",
+      "blood_detectable": true,
+      "normal_range": "<25 μg/mL",
+      "ckd_change": "Elevated",
+      "pathway": "Glycine conjugation",
+      "butterfly_score": 0.77
+    },
+    {
+      "name": "Phosphate",
+      "hmdb_id": "HMDB0001429",
+      "kegg_id": "C00009",
+      "category": "Mineral",
+      "blood_detectable": true,
+      "normal_range": "2.5-4.5 mg/dL",
+      "ckd_change": "Elevated (late CKD)",
+      "pathway": "Mineral metabolism",
+      "butterfly_score": 0.81
+    },
+    {
+      "name": "PTH (Parathyroid Hormone)",
+      "hmdb_id": null,
+      "kegg_id": null,
+      "category": "Hormone",
+      "blood_detectable": true,
+      "normal_range": "10-65 pg/mL",
+      "ckd_change": "Elevated",
+      "pathway": "Calcium homeostasis",
+      "butterfly_score": 0.85
+    }
+  ],
+
+  "quality_gate": {
+    "gate_id": "B5_QG",
+    "criterion": "blood_candidates >= 50",
+    "value": 89,
+    "threshold": 50,
+    "status": "PASSED",
+    "severity": "WARNING"
+  }
+}

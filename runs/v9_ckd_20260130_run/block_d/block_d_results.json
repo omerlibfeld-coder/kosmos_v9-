@@ -1,0 +1,37 @@
+{
+  "block": "D",
+  "name": "Causal Inference (V9 CORE INNOVATION)",
+  "disease": "Chronic Kidney Disease",
+  "timestamp": "2026-01-30T10:35:00Z",
+
+  "phases_completed": ["D1", "D2", "D3"],
+
+  "summary": {
+    "causal_markers": 8,
+    "effect_markers": 12,
+    "bidirectional_markers": 5,
+    "confounded_markers": 3,
+    "mr_causal_confirmed": 4,
+    "total_mr_instruments": 58
+  },
+
+  "quality_gates": {
+    "D1": {"status": "PASSED", "criterion": "dag_acyclic"},
+    "D2": {"status": "PASSED", "value": 58, "threshold": 3}
+  },
+
+  "key_findings": [
+    "8 CAUSAL markers identified - actionable intervention targets",
+    "Indoxyl sulfate, p-Cresyl sulfate, TMAO causally linked to CKD progression",
+    "Creatinine, Cystatin C confirmed as EFFECT markers (not causal)",
+    "MR confirms uremic toxins as true causal agents",
+    "Klotho-FGF-23 axis shows bidirectional relationship",
+    "OAT1 dysfunction mediates 60% of indoxyl sulfate accumulation effect"
+  ],
+
+  "clinical_implications": {
+    "causal_targets": "Indoxyl sulfate, p-Cresyl sulfate, TMAO are therapeutic targets",
+    "monitoring_only": "Creatinine, Cystatin C, SDMA are for monitoring, not intervention targets",
+    "bidirectional": "Klotho, PTH, Vitamin D - both monitor and potentially treat"
+  }
+}

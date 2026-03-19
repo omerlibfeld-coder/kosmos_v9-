@@ -1,0 +1,331 @@
+{
+  "version": "9.0",
+  "description": "Quality Gates for KOSMOS V9 Pipeline - 8 CRITICAL, 36 WARNING",
+
+  "severity_levels": {
+    "CRITICAL": "Pipeline blocked if failed - must resolve before proceeding",
+    "WARNING": "Proceed with caution, note in findings",
+    "OPTIONAL": "Nice to have, skip if data unavailable"
+  },
+
+  "gates": {
+    "A1": {
+      "phase_name": "Multi-Ontology Disease Resolution",
+      "criterion": "ontology_count",
+      "threshold": 1,
+      "operator": ">=",
+      "severity": "CRITICAL",
+      "description": "At least 1 major ontology mapping required"
+    },
+    "A1_tissue": {
+      "phase_name": "Tissue Identification",
+      "criterion": "tissue_count",
+      "threshold": 1,
+      "operator": ">=",
+      "severity": "CRITICAL",
+      "description": "At least 1 affected tissue must be identified"
+    },
+    "A2": {
+      "phase_name": "Bidirectional Gene Discovery",
+      "criterion": "gene_count",
+      "threshold": 50,
+      "operator": ">=",
+      "severity": "WARNING",
+      "description": "At least 50 disease-associated genes"
+    },
+    "A2_gwas": {
+      "phase_name": "GWAS Gene Coverage",
+      "criterion": "gwas_gene_count",
+      "threshold": 5,
+      "operator": ">=",
+      "severity": "WARNING",
+      "description": "At least 5 genes from GWAS"
+    },
+    "A3": {
+      "phase_name": "Pathway Enrichment",
+      "criterion": "pathway_count",
+      "threshold": 10,
+      "operator": ">=",
+      "severity": "WARNING",
+      "description": "At least 10 significantly enriched pathways"
+    },
+    "A3_crosstalk": {
+      "phase_name": "Pathway Crosstalk",
+      "criterion": "network_connected",
+      "threshold": true,
+      "operator": "==",
+      "severity": "WARNING",
+      "description": "Pathway network should be connected"
+    },
+
+    "B1": {
+      "phase_name": "Context-Specific Model Extraction",
+      "criterion": "memote_pass",
+      "threshold": true,
+      "operator": "==",
+      "severity": "CRITICAL",
+      "description": "MEMOTE quality check must pass"
+    },
+    "B1_tasks": {
+      "phase_name": "Essential Tasks",
+      "criterion": "essential_tasks_achievable",
+      "threshold": true,
+      "operator": "==",
+      "severity": "CRITICAL",
+      "description": "Model must achieve essential metabolic tasks"
+    },
+    "B2": {
+      "phase_name": "Multi-Tissue Model",
+      "criterion": "model_feasible",
+      "threshold": true,
+      "operator": "==",
+      "severity": "WARNING",
+      "description": "Multi-tissue model must be feasible"
+    },
+    "B2_blood": {
+      "phase_name": "Blood Steady State",
+      "criterion": "blood_steady_state",
+      "threshold": true,
+      "operator": "==",
+      "severity": "WARNING",
+      "description": "Blood compartment at steady state"
+    },
+    "B3": {
+      "phase_name": "Thermodynamic FBA",
+      "criterion": "tfa_feasible",
+      "threshold": true,
+      "operator": "==",
+      "severity": "CRITICAL",
+      "description": "TFA must find feasible solution"
+    },
+    "B3_constrained": {
+      "phase_name": "Reaction Constraints",
+      "criterion": "newly_constrained_fraction",
+      "threshold": 0.10,
+      "operator": "<",
+      "severity": "WARNING",
+      "description": "Less than 10% reactions newly constrained"
+    },
+    "B4": {
+      "phase_name": "Metabolic Control Analysis",
+      "criterion": "fcc_sum",
+      "threshold": 0.95,
+      "operator": ">=",
+      "severity": "WARNING",
+      "description": "FCCs should sum close to 1 (summation theorem)"
+    },
+    "B5": {
+      "phase_name": "Dynamic FBA",
+      "criterion": "steady_state_per_stage",
+      "threshold": true,
+      "operator": "==",
+      "severity": "WARNING",
+      "description": "Steady state achievable at each disease stage"
+    },
+    "B6": {
+      "phase_name": "Ensemble Modeling",
+      "criterion": "stable_models",
+      "threshold": 500,
+      "operator": ">=",
+      "severity": "WARNING",
+      "description": "At least 500 stable ensemble models"
+    },
+    "B6_cv": {
+      "phase_name": "Prediction Variation",
+      "criterion": "key_predictions_cv",
+      "threshold": 0.50,
+      "operator": "<",
+      "severity": "WARNING",
+      "description": "Key predictions CV < 50%"
+    },
+
+    "C1": {
+      "phase_name": "Network Controllability",
+      "criterion": "driver_set_found",
+      "threshold": true,
+      "operator": "==",
+      "severity": "CRITICAL",
+      "description": "Driver node set must be identified"
+    },
+    "C1_fraction": {
+      "phase_name": "Driver Fraction",
+      "criterion": "driver_fraction",
+      "threshold": 0.30,
+      "operator": "<",
+      "severity": "WARNING",
+      "description": "Driver fraction typically < 30%"
+    },
+    "C2": {
+      "phase_name": "Network Observability",
+      "criterion": "sensor_set_found",
+      "threshold": true,
+      "operator": "==",
+      "severity": "CRITICAL",
+      "description": "Sensor node set must be identified"
+    },
+    "C2_observability": {
+      "phase_name": "Panel Observability",
+      "criterion": "panel_observability",
+      "threshold": 0.90,
+      "operator": ">=",
+      "severity": "CRITICAL",
+      "description": "Optimal panel must achieve >90% observability"
+    },
+    "C3": {
+      "phase_name": "DNB Detection",
+      "criterion": "longitudinal_data_available",
+      "threshold": true,
+      "operator": "==",
+      "severity": "OPTIONAL",
+      "description": "Requires longitudinal data"
+    },
+
+    "D1": {
+      "phase_name": "Causal Network Discovery",
+      "criterion": "dag_acyclic",
+      "threshold": true,
+      "operator": "==",
+      "severity": "CRITICAL",
+      "description": "Resulting DAG must be acyclic"
+    },
+    "D1_convergence": {
+      "phase_name": "PC Algorithm Convergence",
+      "criterion": "algorithm_converged",
+      "threshold": true,
+      "operator": "==",
+      "severity": "CRITICAL",
+      "description": "PC algorithm must converge"
+    },
+    "D2": {
+      "phase_name": "Mendelian Randomization",
+      "criterion": "instrument_count",
+      "threshold": 3,
+      "operator": ">=",
+      "severity": "WARNING",
+      "description": "At least 3 instruments per metabolite preferred"
+    },
+    "D3": {
+      "phase_name": "Mediation Analysis",
+      "criterion": "effects_estimable",
+      "threshold": true,
+      "operator": "==",
+      "severity": "WARNING",
+      "description": "Both total and direct effects must be estimable"
+    },
+
+    "E1": {
+      "phase_name": "Blood Exchange Flux",
+      "criterion": "exchange_flux_nonzero",
+      "threshold": true,
+      "operator": "==",
+      "severity": "WARNING",
+      "description": "Non-zero tissue-blood exchange flux"
+    },
+    "E2": {
+      "phase_name": "Microbiome Classification",
+      "criterion": "all_classified",
+      "threshold": true,
+      "operator": "==",
+      "severity": "WARNING",
+      "description": "All candidates classified for origin"
+    },
+    "E3": {
+      "phase_name": "Transporter Expression",
+      "criterion": "flux_expression_consistent",
+      "threshold": true,
+      "operator": "==",
+      "severity": "WARNING",
+      "description": "Transporter expression consistent with flux"
+    },
+
+    "F1": {
+      "phase_name": "Literature Mining",
+      "criterion": "search_completed",
+      "threshold": true,
+      "operator": "==",
+      "severity": "WARNING",
+      "description": "Literature search must complete"
+    },
+    "F2": {
+      "phase_name": "GWAS Colocalization",
+      "criterion": "data_available",
+      "threshold": true,
+      "operator": "==",
+      "severity": "OPTIONAL",
+      "description": "Requires mQTL and GWAS data"
+    },
+    "F3": {
+      "phase_name": "Clinical Assay Feasibility",
+      "criterion": "top_assessed",
+      "threshold": true,
+      "operator": "==",
+      "severity": "WARNING",
+      "description": "Feasibility assessed for top candidates"
+    },
+
+    "G1": {
+      "phase_name": "Seven-Factor Scoring",
+      "criterion": "all_scored",
+      "threshold": true,
+      "operator": "==",
+      "severity": "WARNING",
+      "description": "All candidates must be scored"
+    },
+    "G2": {
+      "phase_name": "ML Feature Selection",
+      "criterion": "ml_auc",
+      "threshold": 0.70,
+      "operator": ">=",
+      "severity": "WARNING",
+      "description": "ML AUC >= 0.7 on held-out data"
+    },
+    "G3": {
+      "phase_name": "Panel Optimization",
+      "criterion": "panels_exceed_minimum",
+      "threshold": true,
+      "operator": "==",
+      "severity": "WARNING",
+      "description": "Each panel exceeds minimum thresholds"
+    },
+    "G4": {
+      "phase_name": "Uncertainty Quantification",
+      "criterion": "top20_uncertainty_quantified",
+      "threshold": true,
+      "operator": "==",
+      "severity": "WARNING",
+      "description": "Uncertainty quantified for top 20"
+    },
+
+    "H1": {
+      "phase_name": "Known Biomarker Recall",
+      "criterion": "recall_at_20",
+      "threshold": 0.50,
+      "operator": ">=",
+      "severity": "WARNING",
+      "description": "Recall@20 >= 50% for well-characterized diseases"
+    },
+    "H2": {
+      "phase_name": "Cross-Disease Specificity",
+      "criterion": "top10_specific_fraction",
+      "threshold": 0.50,
+      "operator": ">=",
+      "severity": "WARNING",
+      "description": "At least 50% of top 10 disease-specific"
+    },
+    "H3": {
+      "phase_name": "Perturbation Recovery",
+      "criterion": "direction_match_fraction",
+      "threshold": 0.70,
+      "operator": ">",
+      "severity": "WARNING",
+      "description": ">70% predicted changes match experimental direction"
+    }
+  },
+
+  "summary": {
+    "total_gates": 44,
+    "critical_count": 8,
+    "warning_count": 34,
+    "optional_count": 2
+  }
+}

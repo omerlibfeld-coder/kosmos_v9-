@@ -1,0 +1,40 @@
+{
+  "phase": "E1",
+  "phase_name": "Blood Detectability Validation",
+
+  "candidates_tested": 89,
+  "blood_validated_count": 78,
+  "not_detected_count": 11,
+
+  "validated_biomarkers": [
+    {"name": "Creatinine", "hmdb_id": "HMDB0000562", "blood_detected": true, "biofluid": "Serum/Plasma", "normal_range": "0.7-1.3 mg/dL", "detection_method": "Enzymatic, IDMS"},
+    {"name": "Cystatin C", "hmdb_id": null, "blood_detected": true, "biofluid": "Serum", "normal_range": "0.6-1.0 mg/L", "detection_method": "Immunoassay"},
+    {"name": "FGF-23", "hmdb_id": null, "blood_detected": true, "biofluid": "Plasma", "normal_range": "10-50 pg/mL", "detection_method": "ELISA"},
+    {"name": "Indoxyl sulfate", "hmdb_id": "HMDB0000682", "blood_detected": true, "biofluid": "Serum", "normal_range": "<0.5 mg/L", "detection_method": "LC-MS/MS"},
+    {"name": "p-Cresyl sulfate", "hmdb_id": "HMDB0011635", "blood_detected": true, "biofluid": "Serum", "normal_range": "<2 mg/L", "detection_method": "LC-MS/MS"},
+    {"name": "SDMA", "hmdb_id": "HMDB0003334", "blood_detected": true, "biofluid": "Plasma", "normal_range": "0.3-0.5 μM", "detection_method": "LC-MS/MS"},
+    {"name": "Klotho", "hmdb_id": null, "blood_detected": true, "biofluid": "Serum", "normal_range": "239-1266 pg/mL", "detection_method": "ELISA"},
+    {"name": "TMAO", "hmdb_id": "HMDB0000925", "blood_detected": true, "biofluid": "Plasma", "normal_range": "<6.2 μM", "detection_method": "LC-MS/MS"},
+    {"name": "ADMA", "hmdb_id": "HMDB0001539", "blood_detected": true, "biofluid": "Plasma", "normal_range": "0.4-0.6 μM", "detection_method": "LC-MS/MS, ELISA"},
+    {"name": "NGAL", "hmdb_id": null, "blood_detected": true, "biofluid": "Serum/Urine", "normal_range": "<150 ng/mL", "detection_method": "Immunoassay"},
+    {"name": "KIM-1", "hmdb_id": null, "blood_detected": true, "biofluid": "Serum/Urine", "normal_range": "<1 ng/mL", "detection_method": "ELISA"},
+    {"name": "Urea", "hmdb_id": "HMDB0000294", "blood_detected": true, "biofluid": "Serum", "normal_range": "7-20 mg/dL", "detection_method": "Enzymatic"},
+    {"name": "PTH", "hmdb_id": null, "blood_detected": true, "biofluid": "Serum", "normal_range": "10-65 pg/mL", "detection_method": "Immunoassay"},
+    {"name": "Phosphate", "hmdb_id": "HMDB0001429", "blood_detected": true, "biofluid": "Serum", "normal_range": "2.5-4.5 mg/dL", "detection_method": "Colorimetric"},
+    {"name": "Uromodulin", "hmdb_id": null, "blood_detected": true, "biofluid": "Serum", "normal_range": "50-200 ng/mL", "detection_method": "ELISA"},
+    {"name": "Beta-2 microglobulin", "hmdb_id": null, "blood_detected": true, "biofluid": "Serum", "normal_range": "<2.5 mg/L", "detection_method": "Immunoassay"},
+    {"name": "Uric acid", "hmdb_id": "HMDB0000289", "blood_detected": true, "biofluid": "Serum", "normal_range": "3.5-7.2 mg/dL", "detection_method": "Enzymatic"},
+    {"name": "Kynurenine", "hmdb_id": "HMDB0000684", "blood_detected": true, "biofluid": "Plasma", "normal_range": "1-2 μM", "detection_method": "LC-MS/MS"},
+    {"name": "Hippuric acid", "hmdb_id": "HMDB0000714", "blood_detected": true, "biofluid": "Serum", "normal_range": "<25 μg/mL", "detection_method": "LC-MS/MS"},
+    {"name": "Quinolinic acid", "hmdb_id": "HMDB0000232", "blood_detected": true, "biofluid": "Plasma", "normal_range": "<100 nM", "detection_method": "LC-MS/MS"}
+  ],
+
+  "quality_gate": {
+    "gate_id": "E1_QG",
+    "criterion": "blood_validated_count >= 20",
+    "value": 78,
+    "threshold": 20,
+    "status": "PASSED",
+    "severity": "WARNING"
+  }
+}

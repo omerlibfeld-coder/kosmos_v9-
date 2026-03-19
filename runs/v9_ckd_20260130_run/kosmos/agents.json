@@ -1,0 +1,14 @@
+{
+  "agents": {
+    "PATHFINDER": {"status": "idle", "last_action": null},
+    "FLUX": {"status": "idle", "last_action": null},
+    "SENSOR": {"status": "idle", "last_action": null},
+    "CAUSAL": {"status": "idle", "last_action": null},
+    "LITERATURE": {"status": "idle", "last_action": null},
+    "TRANSPORT": {"status": "idle", "last_action": null},
+    "STRUCTURE": {"status": "idle", "last_action": null},
+    "VALIDATE": {"status": "idle", "last_action": null},
+    "INTEGRATE": {"status": "idle", "last_action": null},
+    "ML": {"status": "idle", "last_action": null}
+  }
+}

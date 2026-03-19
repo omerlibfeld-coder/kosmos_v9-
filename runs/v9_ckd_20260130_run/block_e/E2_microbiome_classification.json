@@ -1,0 +1,28 @@
+{
+  "phase": "E2",
+  "phase_name": "Microbiome Classification",
+
+  "origin_classification": {
+    "HOST_ONLY": {
+      "count": 15,
+      "metabolites": ["Creatinine", "Cystatin C", "SDMA", "ADMA", "Urea", "Uric acid", "FGF-23", "Klotho", "PTH", "NGAL", "KIM-1", "Uromodulin", "Beta-2 microglobulin", "Phosphate", "Kynurenine"],
+      "note": "Cleanest biomarkers - no microbiome confounding"
+    },
+    "GUT_DERIVED": {
+      "count": 4,
+      "metabolites": ["Indoxyl sulfate", "p-Cresyl sulfate", "TMAO", "Hippuric acid"],
+      "note": "Produced by gut bacteria from dietary precursors"
+    },
+    "SHARED": {
+      "count": 2,
+      "metabolites": ["Phenylacetylglutamine", "3-Indoleacetic acid"],
+      "note": "Both host and microbiome can produce"
+    }
+  },
+
+  "clinical_implications": {
+    "gut_derived_markers": "Gut-derived uremic toxins (indoxyl sulfate, p-cresyl sulfate) are influenced by diet and microbiome composition",
+    "dietary_interventions": "Low protein diet can reduce gut-derived uremic toxin production",
+    "probiotic_potential": "Modifying gut microbiome may reduce uremic toxin burden"
+  }
+}

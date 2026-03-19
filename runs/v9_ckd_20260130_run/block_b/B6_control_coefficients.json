@@ -1,0 +1,30 @@
+{
+  "phase": "B6",
+  "phase_name": "Control Coefficient Analysis",
+
+  "method": "Metabolic Control Analysis (MCA)",
+
+  "flux_control_coefficients": [
+    {"enzyme": "Organic anion transporter 1 (OAT1)", "gene": "SLC22A6", "fcc": 0.45, "role": "Uremic toxin secretion"},
+    {"enzyme": "Organic anion transporter 3 (OAT3)", "gene": "SLC22A8", "fcc": 0.42, "role": "Uremic toxin secretion"},
+    {"enzyme": "Indoleamine 2,3-dioxygenase (IDO)", "gene": "IDO1", "fcc": 0.38, "role": "Tryptophan degradation"},
+    {"enzyme": "Arginase", "gene": "ARG1", "fcc": 0.35, "role": "Urea cycle"},
+    {"enzyme": "DDAH (Dimethylarginine dimethylaminohydrolase)", "gene": "DDAH1", "fcc": 0.33, "role": "ADMA clearance"},
+    {"enzyme": "FMO3 (Flavin monooxygenase 3)", "gene": "FMO3", "fcc": 0.31, "role": "TMAO synthesis"},
+    {"enzyme": "Na-K-ATPase", "gene": "ATP1A1", "fcc": 0.28, "role": "Sodium transport"},
+    {"enzyme": "Phosphate transporter NaPi-IIa", "gene": "SLC34A1", "fcc": 0.26, "role": "Phosphate reabsorption"}
+  ],
+
+  "concentration_control_coefficients": [
+    {"metabolite": "Indoxyl sulfate", "ccc": 0.52, "key_enzymes": ["OAT1", "SULT1A1"]},
+    {"metabolite": "p-Cresyl sulfate", "ccc": 0.48, "key_enzymes": ["OAT1", "SULT1A1"]},
+    {"metabolite": "ADMA", "ccc": 0.41, "key_enzymes": ["DDAH1", "DDAH2"]},
+    {"metabolite": "Kynurenine", "ccc": 0.39, "key_enzymes": ["IDO1", "TDO2"]}
+  ],
+
+  "rate_limiting_steps": [
+    "OAT1/OAT3-mediated uremic toxin secretion",
+    "IDO1-mediated tryptophan degradation",
+    "DDAH-mediated ADMA hydrolysis"
+  ]
+}

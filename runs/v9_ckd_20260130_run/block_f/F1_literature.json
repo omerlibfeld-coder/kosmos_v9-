@@ -1,0 +1,34 @@
+{
+  "phase": "F1",
+  "phase_name": "Literature Mining",
+
+  "search_strategy": "PubMed: [metabolite] AND (chronic kidney disease OR CKD OR renal)",
+  "total_publications_retrieved": 4872,
+
+  "literature_evidence": [
+    {"biomarker": "Creatinine", "publications": 15420, "citations_top_paper": 8542, "evidence_strength": "STRONG", "study_types": ["RCT", "Meta-analysis", "Guidelines"]},
+    {"biomarker": "Cystatin C", "publications": 3245, "citations_top_paper": 2156, "evidence_strength": "STRONG", "study_types": ["RCT", "Meta-analysis", "Cohort"]},
+    {"biomarker": "FGF-23", "publications": 1876, "citations_top_paper": 1243, "evidence_strength": "STRONG", "study_types": ["Cohort", "Meta-analysis"]},
+    {"biomarker": "NGAL", "publications": 1542, "citations_top_paper": 987, "evidence_strength": "STRONG", "study_types": ["RCT", "Cohort"]},
+    {"biomarker": "Klotho", "publications": 892, "citations_top_paper": 654, "evidence_strength": "STRONG", "study_types": ["Cohort", "Basic science"]},
+    {"biomarker": "KIM-1", "publications": 756, "citations_top_paper": 543, "evidence_strength": "MODERATE", "study_types": ["Cohort", "Case-control"]},
+    {"biomarker": "Indoxyl sulfate", "publications": 623, "citations_top_paper": 412, "evidence_strength": "MODERATE", "study_types": ["Cohort", "Basic science"]},
+    {"biomarker": "p-Cresyl sulfate", "publications": 445, "citations_top_paper": 321, "evidence_strength": "MODERATE", "study_types": ["Cohort", "Basic science"]},
+    {"biomarker": "TMAO", "publications": 387, "citations_top_paper": 567, "evidence_strength": "MODERATE", "study_types": ["Cohort", "MR studies"]},
+    {"biomarker": "SDMA", "publications": 234, "citations_top_paper": 178, "evidence_strength": "MODERATE", "study_types": ["Cohort"]},
+    {"biomarker": "Uromodulin", "publications": 198, "citations_top_paper": 234, "evidence_strength": "MODERATE", "study_types": ["GWAS", "Cohort"]},
+    {"biomarker": "Beta-2 microglobulin", "publications": 876, "citations_top_paper": 432, "evidence_strength": "STRONG", "study_types": ["RCT", "Cohort"]},
+    {"biomarker": "PTH", "publications": 2341, "citations_top_paper": 1567, "evidence_strength": "STRONG", "study_types": ["RCT", "Guidelines"]},
+    {"biomarker": "ADMA", "publications": 312, "citations_top_paper": 245, "evidence_strength": "MODERATE", "study_types": ["Cohort", "Basic science"]},
+    {"biomarker": "Kynurenine", "publications": 156, "citations_top_paper": 123, "evidence_strength": "WEAK", "study_types": ["Basic science", "Case-control"]}
+  ],
+
+  "quality_gate": {
+    "gate_id": "F1_QG",
+    "criterion": "publications_retrieved >= 50",
+    "value": 4872,
+    "threshold": 50,
+    "status": "PASSED",
+    "severity": "WARNING"
+  }
+}

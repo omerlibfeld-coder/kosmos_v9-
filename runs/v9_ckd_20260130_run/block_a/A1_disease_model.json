@@ -1,0 +1,62 @@
+{
+  "phase": "A1",
+  "phase_name": "Multi-Ontology Disease Resolution",
+  "disease_name": "Chronic Kidney Disease",
+  "disease_description": "Progressive loss of kidney function characterized by declining glomerular filtration rate (GFR), proteinuria, and eventual end-stage renal disease requiring dialysis or transplantation.",
+
+  "ontology_mappings": {
+    "KEGG": "H01519",
+    "MONDO": "MONDO:0005300",
+    "EFO": "EFO:0003884",
+    "DOID": "DOID:784",
+    "ICD10": "N18",
+    "OMIM": "612551",
+    "MeSH": "D051436",
+    "SNOMED": "709044004"
+  },
+
+  "disease_stages": {
+    "Stage 1": "GFR ≥90 mL/min with kidney damage markers",
+    "Stage 2": "GFR 60-89 mL/min with kidney damage",
+    "Stage 3a": "GFR 45-59 mL/min",
+    "Stage 3b": "GFR 30-44 mL/min",
+    "Stage 4": "GFR 15-29 mL/min",
+    "Stage 5": "GFR <15 mL/min (ESRD)"
+  },
+
+  "affected_tissues": [
+    "kidney",
+    "glomerulus",
+    "proximal tubule",
+    "distal tubule",
+    "collecting duct",
+    "renal vasculature",
+    "blood"
+  ],
+
+  "primary_causes": {
+    "Diabetic nephropathy": "40%",
+    "Hypertensive nephrosclerosis": "25%",
+    "Glomerulonephritis": "10%",
+    "Polycystic kidney disease": "5%",
+    "Other/Unknown": "20%"
+  },
+
+  "key_pathophysiology": [
+    "Glomerular hyperfiltration and hypertrophy",
+    "Tubulointerstitial fibrosis",
+    "Inflammation and oxidative stress",
+    "Uremic toxin accumulation",
+    "Mineral and bone disorder (CKD-MBD)",
+    "Cardiovascular complications"
+  ],
+
+  "quality_gate": {
+    "gate_id": "A1_QG",
+    "criterion": "ontology_count >= 1",
+    "value": 8,
+    "threshold": 1,
+    "status": "PASSED",
+    "severity": "CRITICAL"
+  }
+}

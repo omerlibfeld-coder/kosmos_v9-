@@ -1,0 +1,71 @@
+{
+  "phase": "C3",
+  "phase_name": "Optimal Sensor Selection",
+
+  "method": "Greedy selection with blood-detectability constraint",
+
+  "selection_criteria": {
+    "target_observability": 0.90,
+    "constraint": "blood_detectable = true",
+    "max_panel_size": 15,
+    "optimization": "minimize panel size while maximizing observability"
+  },
+
+  "final_optimal_panel": {
+    "panel_size": 7,
+    "metabolites": [
+      {
+        "name": "Creatinine",
+        "observability_contribution": 0.28,
+        "cumulative_observability": 0.28,
+        "category": "GFR marker"
+      },
+      {
+        "name": "Cystatin C",
+        "observability_contribution": 0.18,
+        "cumulative_observability": 0.46,
+        "category": "GFR marker"
+      },
+      {
+        "name": "FGF-23",
+        "observability_contribution": 0.14,
+        "cumulative_observability": 0.60,
+        "category": "CKD-MBD"
+      },
+      {
+        "name": "Indoxyl sulfate",
+        "observability_contribution": 0.12,
+        "cumulative_observability": 0.72,
+        "category": "Uremic toxin"
+      },
+      {
+        "name": "SDMA",
+        "observability_contribution": 0.08,
+        "cumulative_observability": 0.80,
+        "category": "Renal clearance"
+      },
+      {
+        "name": "Klotho",
+        "observability_contribution": 0.07,
+        "cumulative_observability": 0.87,
+        "category": "CKD-MBD"
+      },
+      {
+        "name": "p-Cresyl sulfate",
+        "observability_contribution": 0.05,
+        "cumulative_observability": 0.92,
+        "category": "Uremic toxin"
+      }
+    ],
+    "total_observability": 0.92
+  },
+
+  "panel_categories_coverage": {
+    "GFR_markers": ["Creatinine", "Cystatin C"],
+    "CKD_MBD_markers": ["FGF-23", "Klotho"],
+    "Uremic_toxins": ["Indoxyl sulfate", "p-Cresyl sulfate"],
+    "Renal_clearance": ["SDMA"]
+  },
+
+  "clinical_recommendation": "This 7-marker panel provides comprehensive CKD state observability covering: (1) filtration function, (2) mineral-bone disorder, (3) uremic toxin burden, and (4) tubular secretion capacity."
+}

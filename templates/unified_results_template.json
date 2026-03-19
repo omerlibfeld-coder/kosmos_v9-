@@ -1,0 +1,95 @@
+{
+  "pipeline_info": {
+    "version": "KOSMOS V9.0",
+    "disease": "{{DISEASE_NAME}}",
+    "execution_date": "{{EXECUTION_DATE}}",
+    "orchestrator": "Claude",
+    "total_blocks": 8,
+    "total_phases": 23,
+    "quality_gates_passed": "{{QG_PASSED}}",
+    "quality_gates_warned": "{{QG_WARNED}}"
+  },
+
+  "disease_model": {
+    "name": "{{DISEASE_NAME}}",
+    "synonyms": [],
+    "ontology_mappings": {
+      "KEGG": "",
+      "MONDO": "",
+      "EFO": "",
+      "DOID": "",
+      "ICD10": "",
+      "OMIM": "",
+      "MeSH": "",
+      "SNOMED": ""
+    },
+    "affected_tissues": [],
+    "primary_causes": {}
+  },
+
+  "discovery_statistics": {
+    "genes_discovered": 0,
+    "pathways_identified": 0,
+    "metabolites_cataloged": 0,
+    "blood_validated_biomarkers": 0,
+    "ranked_biomarkers": 0,
+    "validated_tier": 0,
+    "high_tier": 0
+  },
+
+  "v9_innovations_applied": {
+    "thermodynamic_fba": {
+      "method": "pyTFA component contribution",
+      "healthy_objective": 1.0,
+      "disease_objective": 0.0,
+      "type_iii_loops_eliminated": 0
+    },
+    "observability_analysis": {
+      "sensor_nodes_identified": 0,
+      "optimal_panel_size": 0,
+      "panel_observability": 0.0
+    },
+    "causal_inference": {
+      "causal_markers": 0,
+      "effect_markers": 0,
+      "bidirectional_markers": 0,
+      "confounded_markers": 0
+    }
+  },
+
+  "top_20_biomarkers": [
+    {
+      "rank": 1,
+      "biomarker": "{{BIOMARKER_NAME}}",
+      "v9_score": 0.0,
+      "tier": "VALIDATED",
+      "causal_class": "EFFECT",
+      "observability": 0.0,
+      "clinical_utility": ""
+    }
+  ],
+
+  "optimal_panels": {
+    "screening_panel": {
+      "markers": [],
+      "sensitivity": "",
+      "cost_estimate": ""
+    },
+    "comprehensive_panel": {
+      "markers": [],
+      "observability": "",
+      "cost_estimate": ""
+    }
+  },
+
+  "validation_metrics": {
+    "recall_at_5": 0.0,
+    "recall_at_10": 0.0,
+    "recall_at_15": 0.0,
+    "recall_at_20": 0.0,
+    "mean_reciprocal_rank": 0.0,
+    "cross_disease_specificity": 0.0
+  },
+
+  "key_findings": []
+}

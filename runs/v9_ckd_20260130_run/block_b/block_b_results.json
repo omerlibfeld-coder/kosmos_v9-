@@ -1,0 +1,32 @@
+{
+  "block": "B",
+  "name": "Metabolic Modeling",
+  "disease": "Chronic Kidney Disease",
+  "timestamp": "2026-01-30T10:15:00Z",
+
+  "phases_completed": ["B1", "B2", "B3", "B4", "B5", "B6"],
+
+  "summary": {
+    "model_reactions": 3847,
+    "model_metabolites": 2156,
+    "tfa_feasible": true,
+    "disease_objective_reduction": "28%",
+    "metabolites_cataloged": 156,
+    "blood_detectable": 89
+  },
+
+  "quality_gates": {
+    "B1": {"status": "PASSED", "criterion": "model_quality"},
+    "B3": {"status": "PASSED", "criterion": "tfa_feasible"},
+    "B5": {"status": "PASSED", "value": 89, "threshold": 50}
+  },
+
+  "key_findings": [
+    "Kidney-specific model extracted with 3847 reactions",
+    "TFA confirms 28% reduction in metabolic capacity in disease state",
+    "Uremic toxin pathways show 110% increase in flux (tryptophan degradation)",
+    "OAT1/OAT3 transporters identified as rate-limiting for toxin clearance",
+    "89 blood-detectable metabolite candidates identified",
+    "FGF-23, Klotho, indoxyl sulfate show highest butterfly scores"
+  ]
+}

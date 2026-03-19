@@ -1,0 +1,56 @@
+{
+  "phase": "A2",
+  "phase_name": "Bidirectional Gene Discovery",
+
+  "discovery_sources": {
+    "OpenTargets": 156,
+    "GWAS_Catalog": 89,
+    "KEGG_Disease": 45,
+    "Reverse_Discovery": 32
+  },
+
+  "total_genes_discovered": 248,
+
+  "core_genes": [
+    {"symbol": "UMOD", "name": "Uromodulin", "score": 0.95, "source": "GWAS+OpenTargets", "role": "Tubular marker"},
+    {"symbol": "SHROOM3", "name": "Shroom Family Member 3", "score": 0.92, "source": "GWAS", "role": "Podocyte function"},
+    {"symbol": "SLC34A1", "name": "Solute Carrier 34A1", "score": 0.90, "source": "GWAS", "role": "Phosphate transport"},
+    {"symbol": "GATM", "name": "Glycine Amidinotransferase", "score": 0.88, "source": "GWAS", "role": "Creatine synthesis"},
+    {"symbol": "CST3", "name": "Cystatin C", "score": 0.87, "source": "OpenTargets", "role": "GFR marker gene"},
+    {"symbol": "NPHS1", "name": "Nephrin", "score": 0.86, "source": "KEGG", "role": "Podocyte slit diaphragm"},
+    {"symbol": "NPHS2", "name": "Podocin", "score": 0.85, "source": "KEGG", "role": "Podocyte slit diaphragm"},
+    {"symbol": "PKD1", "name": "Polycystin-1", "score": 0.84, "source": "KEGG", "role": "Polycystic kidney disease"},
+    {"symbol": "PKD2", "name": "Polycystin-2", "score": 0.83, "source": "KEGG", "role": "Polycystic kidney disease"},
+    {"symbol": "HAVCR1", "name": "KIM-1", "score": 0.82, "source": "OpenTargets", "role": "Tubular injury marker"},
+    {"symbol": "LCN2", "name": "NGAL/Lipocalin-2", "score": 0.81, "source": "OpenTargets", "role": "AKI marker"},
+    {"symbol": "TGFB1", "name": "TGF-beta 1", "score": 0.80, "source": "OpenTargets", "role": "Fibrosis mediator"},
+    {"symbol": "COL1A1", "name": "Collagen Type I", "score": 0.79, "source": "OpenTargets", "role": "Fibrosis"},
+    {"symbol": "FGF23", "name": "Fibroblast Growth Factor 23", "score": 0.78, "source": "OpenTargets", "role": "Phosphate/CKD-MBD"},
+    {"symbol": "KLOTHO", "name": "Klotho", "score": 0.77, "source": "GWAS", "role": "Anti-aging/CKD-MBD"},
+    {"symbol": "PTH", "name": "Parathyroid Hormone", "score": 0.76, "source": "OpenTargets", "role": "CKD-MBD"},
+    {"symbol": "ACE", "name": "Angiotensin Converting Enzyme", "score": 0.75, "source": "GWAS", "role": "RAAS"},
+    {"symbol": "AGT", "name": "Angiotensinogen", "score": 0.74, "source": "GWAS", "role": "RAAS"},
+    {"symbol": "SLC22A2", "name": "OCT2", "score": 0.73, "source": "KEGG", "role": "Organic cation transport"},
+    {"symbol": "SLC22A6", "name": "OAT1", "score": 0.72, "source": "KEGG", "role": "Uremic toxin transport"}
+  ],
+
+  "gwas_loci": [
+    {"rsid": "rs12917707", "gene": "UMOD", "p_value": 1.2e-89, "effect": "eGFR"},
+    {"rsid": "rs17319721", "gene": "SHROOM3", "p_value": 4.5e-56, "effect": "eGFR"},
+    {"rsid": "rs6420094", "gene": "SLC34A1", "p_value": 2.1e-42, "effect": "eGFR"},
+    {"rsid": "rs2453533", "gene": "GATM", "p_value": 8.7e-38, "effect": "eGFR"},
+    {"rsid": "rs1801239", "gene": "CST3", "p_value": 3.2e-35, "effect": "Cystatin C"},
+    {"rsid": "rs10109414", "gene": "PRKAG2", "p_value": 5.6e-28, "effect": "eGFR"},
+    {"rsid": "rs11959928", "gene": "DAB2", "p_value": 1.1e-25, "effect": "eGFR"},
+    {"rsid": "rs9895661", "gene": "WDR72", "p_value": 7.8e-22, "effect": "eGFR"}
+  ],
+
+  "quality_gate": {
+    "gate_id": "A2_QG",
+    "criterion": "gene_count >= 50",
+    "value": 248,
+    "threshold": 50,
+    "status": "PASSED",
+    "severity": "WARNING"
+  }
+}

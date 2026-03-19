@@ -1,0 +1,27 @@
+{
+  "block": "F",
+  "name": "Evidence Integration",
+  "disease": "Chronic Kidney Disease",
+  "timestamp": "2026-01-30T10:45:00Z",
+
+  "phases_completed": ["F1", "F2", "F3"],
+
+  "summary": {
+    "total_publications": 4872,
+    "strong_evidence": 8,
+    "moderate_evidence": 9,
+    "weak_evidence": 3,
+    "fda_approved": 5
+  },
+
+  "quality_gates": {
+    "F1": {"status": "PASSED", "value": 4872, "threshold": 50}
+  },
+
+  "key_findings": [
+    "8 markers have STRONG literature evidence (meta-analyses, RCTs)",
+    "5 markers are FDA-approved for CKD diagnosis",
+    "Creatinine has most publications (15,420) but is EFFECT marker",
+    "Uremic toxins have growing literature but mostly research-stage"
+  ]
+}

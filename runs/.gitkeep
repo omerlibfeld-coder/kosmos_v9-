@@ -1,0 +1,29 @@
+# KOSMOS V9 Pipeline Runs
+
+This directory contains output from KOSMOS V9 biomarker discovery runs.
+
+Each run creates a subdirectory named: v9_{disease}_{timestamp}/
+
+Run structure:
+```
+v9_disease_name_YYYYMMDD_HHMMSS/
+├── kosmos/
+│   ├── state.json
+│   ├── entities.json
+│   ├── hypotheses.json
+│   ├── findings.json
+│   ├── questions.json
+│   ├── agents.json
+│   └── context_summaries/
+├── block_a/
+├── block_b/
+├── block_c/
+├── block_d/
+├── block_e/
+├── block_f/
+├── block_g/
+├── block_h/
+├── KOSMOS_V9_UNIFIED_RESULTS.json
+├── EXECUTION_LOG.md
+└── BIOMARKER_PANELS_AND_DISEASE_STATE.md
+```

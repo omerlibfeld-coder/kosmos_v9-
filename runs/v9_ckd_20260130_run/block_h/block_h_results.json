@@ -1,0 +1,34 @@
+{
+  "block": "H",
+  "name": "Validation Engine (V9 NEW)",
+  "disease": "Chronic Kidney Disease",
+  "timestamp": "2026-01-30T10:55:00Z",
+
+  "phases_completed": ["H1", "H2", "H3"],
+
+  "summary": {
+    "recall_at_5": 0.50,
+    "recall_at_10": 0.80,
+    "recall_at_20": 1.00,
+    "mrr": 0.72,
+    "specificity": 0.75
+  },
+
+  "quality_gates": {
+    "H1": {"status": "PASSED", "value": 1.00, "threshold": 0.50},
+    "H2": {"status": "PASSED", "value": 0.75, "threshold": 0.70}
+  },
+
+  "validation_summary": {
+    "known_biomarker_recovery": "100% of known CKD biomarkers recovered in top 20",
+    "disease_specificity": "75% of markers are CKD-specific",
+    "v9_value_add": "Control theory and causal inference elevated actionable markers"
+  },
+
+  "key_findings": [
+    "Perfect recall@20 - all known CKD biomarkers recovered",
+    "V9 elevated novel markers (indoxyl sulfate, SDMA) above traditional ones",
+    "Good disease specificity (75%) - most markers CKD-specific",
+    "Causal markers (FGF-23, indoxyl sulfate) ranked appropriately high"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "phase": "D3",
+  "phase_name": "Mediation Analysis",
+
+  "method": "Gene → Metabolite → Disease mediation testing",
+
+  "mediation_results": [
+    {
+      "gene": "SLC22A6 (OAT1)",
+      "metabolite": "Indoxyl sulfate",
+      "disease": "CKD progression",
+      "total_effect": 0.45,
+      "direct_effect": 0.18,
+      "indirect_effect": 0.27,
+      "proportion_mediated": 0.60,
+      "interpretation": "60% of OAT1 effect on CKD is mediated through indoxyl sulfate"
+    },
+    {
+      "gene": "FMO3",
+      "metabolite": "TMAO",
+      "disease": "Cardiovascular events",
+      "total_effect": 0.38,
+      "direct_effect": 0.12,
+      "indirect_effect": 0.26,
+      "proportion_mediated": 0.68,
+      "interpretation": "68% of FMO3 effect on CV events is mediated through TMAO"
+    },
+    {
+      "gene": "IDO1",
+      "metabolite": "Kynurenine",
+      "disease": "CKD inflammation",
+      "total_effect": 0.32,
+      "direct_effect": 0.15,
+      "indirect_effect": 0.17,
+      "proportion_mediated": 0.53,
+      "interpretation": "53% of IDO1 effect mediated through kynurenine pathway"
+    },
+    {
+      "gene": "KLOTHO",
+      "metabolite": "FGF-23 signaling",
+      "disease": "CKD-MBD",
+      "total_effect": 0.52,
+      "direct_effect": 0.20,
+      "indirect_effect": 0.32,
+      "proportion_mediated": 0.62,
+      "interpretation": "62% of Klotho effect on CKD-MBD involves FGF-23"
+    },
+    {
+      "gene": "DDAH1",
+      "metabolite": "ADMA",
+      "disease": "Endothelial dysfunction",
+      "total_effect": 0.41,
+      "direct_effect": 0.14,
+      "indirect_effect": 0.27,
+      "proportion_mediated": 0.66,
+      "interpretation": "66% of DDAH1 effect mediated through ADMA clearance"
+    }
+  ],
+
+  "key_mediator_metabolites": [
+    "Indoxyl sulfate - mediates OAT1 → CKD",
+    "TMAO - mediates FMO3 → CV events",
+    "ADMA - mediates DDAH1 → endothelial dysfunction",
+    "FGF-23 - mediates Klotho → CKD-MBD"
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "phase": "G1",
+  "phase_name": "Seven-Factor Evidence Scoring",
+  "v9_enhanced": true,
+
+  "v9_scoring_formula": "V9_SCORE = C×0.15 + L×0.20 + E×0.15 + G×0.10 + Cl×0.10 + O×0.20 + Ca×0.10",
+
+  "factor_weights": {
+    "Computational (C)": 0.15,
+    "Literature (L)": 0.20,
+    "Experimental (E)": 0.15,
+    "Genetic (G)": 0.10,
+    "Clinical (Cl)": 0.10,
+    "Observability (O)": 0.20,
+    "Causality (Ca)": 0.10
+  },
+
+  "penalties_applied": {
+    "CONFOUNDED": -20,
+    "MICROBIOME_ONLY": -10,
+    "NO_TRANSPORT": -15
+  },
+
+  "scored_biomarkers": [
+    {
+      "rank": 1,
+      "biomarker": "Cystatin C",
+      "v9_score": 92.4,
+      "tier": "VALIDATED",
+      "causal_class": "EFFECT",
+      "factors": {"C": 90, "L": 95, "E": 95, "G": 85, "Cl": 100, "O": 96, "Ca": 50}
+    },
+    {
+      "rank": 2,
+      "biomarker": "Creatinine",
+      "v9_score": 91.2,
+      "tier": "VALIDATED",
+      "causal_class": "EFFECT",
+      "factors": {"C": 95, "L": 100, "E": 100, "G": 80, "Cl": 100, "O": 98, "Ca": 50}
+    },
+    {
+      "rank": 3,
+      "biomarker": "FGF-23",
+      "v9_score": 88.6,
+      "tier": "VALIDATED",
+      "causal_class": "CAUSAL",
+      "factors": {"C": 85, "L": 90, "E": 85, "G": 75, "Cl": 90, "O": 94, "Ca": 100}
+    },
+    {
+      "rank": 4,
+      "biomarker": "Indoxyl sulfate",
+      "v9_score": 85.2,
+      "tier": "VALIDATED",
+      "causal_class": "CAUSAL",
+      "factors": {"C": 88, "L": 75, "E": 80, "G": 70, "Cl": 75, "O": 92, "Ca": 100}
+    },
+    {
+      "rank": 5,
+      "biomarker": "Klotho",
+      "v9_score": 84.8,
+      "tier": "VALIDATED",
+      "causal_class": "BIDIRECTIONAL",
+      "factors": {"C": 82, "L": 85, "E": 80, "G": 80, "Cl": 85, "O": 89, "Ca": 80}
+    },
+    {
+      "rank": 6,
+      "biomarker": "SDMA",
+      "v9_score": 83.5,
+      "tier": "VALIDATED",
+      "causal_class": "EFFECT",
+      "factors": {"C": 80, "L": 70, "E": 85, "G": 75, "Cl": 80, "O": 90, "Ca": 50}
+    },
+    {
+      "rank": 7,
+      "biomarker": "p-Cresyl sulfate",
+      "v9_score": 82.1,
+      "tier": "VALIDATED",
+      "causal_class": "CAUSAL",
+      "factors": {"C": 85, "L": 70, "E": 75, "G": 65, "Cl": 70, "O": 87, "Ca": 100}
+    },
+    {
+      "rank": 8,
+      "biomarker": "NGAL",
+      "v9_score": 79.8,
+      "tier": "HIGH",
+      "causal_class": "EFFECT",
+      "factors": {"C": 75, "L": 90, "E": 90, "G": 60, "Cl": 85, "O": 85, "Ca": 50}
+    },
+    {
+      "rank": 9,
+      "biomarker": "Uromodulin",
+      "v9_score": 78.4,
+      "tier": "HIGH",
+      "causal_class": "EFFECT",
+      "factors": {"C": 80, "L": 72, "E": 75, "G": 90, "Cl": 75, "O": 86, "Ca": 50}
+    },
+    {
+      "rank": 10,
+      "biomarker": "PTH",
+      "v9_score": 77.9,
+      "tier": "HIGH",
+      "causal_class": "BIDIRECTIONAL",
+      "factors": {"C": 78, "L": 95, "E": 90, "G": 70, "Cl": 100, "O": 75, "Ca": 80}
+    },
+    {
+      "rank": 11,
+      "biomarker": "KIM-1",
+      "v9_score": 76.2,
+      "tier": "HIGH",
+      "causal_class": "EFFECT",
+      "factors": {"C": 72, "L": 80, "E": 85, "G": 55, "Cl": 75, "O": 84, "Ca": 50}
+    },
+    {
+      "rank": 12,
+      "biomarker": "TMAO",
+      "v9_score": 74.8,
+      "tier": "HIGH",
+      "causal_class": "CAUSAL",
+      "factors": {"C": 70, "L": 75, "E": 70, "G": 80, "Cl": 65, "O": 80, "Ca": 100}
+    },
+    {
+      "rank": 13,
+      "biomarker": "Beta-2 microglobulin",
+      "v9_score": 73.5,
+      "tier": "HIGH",
+      "causal_class": "EFFECT",
+      "factors": {"C": 70, "L": 85, "E": 85, "G": 50, "Cl": 90, "O": 83, "Ca": 50}
+    },
+    {
+      "rank": 14,
+      "biomarker": "ADMA",
+      "v9_score": 72.1,
+      "tier": "HIGH",
+      "causal_class": "CAUSAL",
+      "factors": {"C": 75, "L": 70, "E": 70, "G": 65, "Cl": 70, "O": 81, "Ca": 100}
+    },
+    {
+      "rank": 15,
+      "biomarker": "Uric acid",
+      "v9_score": 68.4,
+      "tier": "HIGH",
+      "causal_class": "CAUSAL",
+      "factors": {"C": 65, "L": 80, "E": 80, "G": 75, "Cl": 85, "O": 78, "Ca": 80}
+    },
+    {
+      "rank": 16,
+      "biomarker": "Kynurenine",
+      "v9_score": 62.3,
+      "tier": "HIGH",
+      "causal_class": "EFFECT",
+      "factors": {"C": 70, "L": 50, "E": 60, "G": 50, "Cl": 60, "O": 82, "Ca": 50}
+    },
+    {
+      "rank": 17,
+      "biomarker": "Phosphate",
+      "v9_score": 61.8,
+      "tier": "HIGH",
+      "causal_class": "CAUSAL",
+      "factors": {"C": 60, "L": 85, "E": 85, "G": 55, "Cl": 100, "O": 65, "Ca": 80}
+    },
+    {
+      "rank": 18,
+      "biomarker": "Urea",
+      "v9_score": 58.2,
+      "tier": "MEDIUM",
+      "causal_class": "EFFECT",
+      "factors": {"C": 60, "L": 90, "E": 90, "G": 40, "Cl": 100, "O": 50, "Ca": 50}
+    },
+    {
+      "rank": 19,
+      "biomarker": "Hippuric acid",
+      "v9_score": 52.4,
+      "tier": "MEDIUM",
+      "causal_class": "EFFECT",
+      "factors": {"C": 55, "L": 45, "E": 50, "G": 35, "Cl": 50, "O": 77, "Ca": 50}
+    },
+    {
+      "rank": 20,
+      "biomarker": "Quinolinic acid",
+      "v9_score": 48.6,
+      "tier": "MEDIUM",
+      "causal_class": "EFFECT",
+      "factors": {"C": 50, "L": 40, "E": 45, "G": 30, "Cl": 45, "O": 79, "Ca": 50}
+    }
+  ],
+
+  "tier_distribution": {
+    "VALIDATED": 7,
+    "HIGH": 10,
+    "MEDIUM": 3,
+    "LOW": 0,
+    "NOVEL": 0
+  },
+
+  "quality_gate": {
+    "gate_id": "G1_QG",
+    "criterion": "all_scored",
+    "value": true,
+    "threshold": true,
+    "status": "PASSED",
+    "severity": "WARNING"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "phase": "G2",
+  "phase_name": "Panel Optimization",
+
+  "optimized_panels": {
+    "screening_panel": {
+      "name": "CKD Screening Panel",
+      "purpose": "Population screening, primary care",
+      "markers": ["Creatinine", "Cystatin C", "UACR"],
+      "size": 3,
+      "sensitivity": "95%",
+      "specificity": "80%",
+      "observability": "46%",
+      "cost_estimate": "$30-50",
+      "rationale": "Minimal cost, high sensitivity for detecting any kidney damage"
+    },
+
+    "diagnostic_panel": {
+      "name": "CKD Diagnostic Panel",
+      "purpose": "Diagnostic confirmation and staging",
+      "markers": ["Creatinine", "Cystatin C", "FGF-23", "PTH", "Phosphate"],
+      "size": 5,
+      "sensitivity": "92%",
+      "specificity": "94%",
+      "observability": "68%",
+      "cost_estimate": "$100-150",
+      "rationale": "Confirms CKD and assesses mineral-bone disorder"
+    },
+
+    "monitoring_panel": {
+      "name": "CKD Monitoring Panel",
+      "purpose": "Disease progression and treatment response",
+      "markers": ["Cystatin C", "FGF-23", "Klotho", "Indoxyl sulfate", "SDMA"],
+      "size": 5,
+      "sensitivity": "90%",
+      "specificity": "88%",
+      "observability": "85%",
+      "cost_estimate": "$200-300",
+      "rationale": "Tracks disease trajectory including uremic toxin burden"
+    },
+
+    "comprehensive_panel": {
+      "name": "CKD Comprehensive Panel",
+      "purpose": "Research and deep phenotyping",
+      "markers": ["Cystatin C", "Creatinine", "FGF-23", "Indoxyl sulfate", "SDMA", "Klotho", "p-Cresyl sulfate", "Uromodulin", "NGAL", "KIM-1", "TMAO", "ADMA", "Kynurenine", "Beta-2 microglobulin", "PTH"],
+      "size": 15,
+      "sensitivity": "98%",
+      "specificity": "96%",
+      "observability": "97%",
+      "cost_estimate": "$800-1500",
+      "rationale": "Maximum disease state observability for research"
+    },
+
+    "v9_optimal_panel": {
+      "name": "V9 Optimal 7-Marker Panel",
+      "purpose": "Optimal balance of observability and clinical utility",
+      "markers": ["Creatinine", "Cystatin C", "FGF-23", "Indoxyl sulfate", "SDMA", "Klotho", "p-Cresyl sulfate"],
+      "size": 7,
+      "sensitivity": "94%",
+      "specificity": "92%",
+      "observability": "92%",
+      "cost_estimate": "$350-500",
+      "rationale": "V9 observability-optimized panel achieving 92% disease state inference"
+    }
+  },
+
+  "panel_comparison": {
+    "observability_vs_cost": [
+      {"panel": "Screening (3)", "observability": 0.46, "cost": 40},
+      {"panel": "Diagnostic (5)", "observability": 0.68, "cost": 125},
+      {"panel": "V9 Optimal (7)", "observability": 0.92, "cost": 425},
+      {"panel": "Comprehensive (15)", "observability": 0.97, "cost": 1150}
+    ]
+  }
+}

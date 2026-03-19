@@ -1,0 +1,39 @@
+{
+  "phase": "H2",
+  "phase_name": "Cross-Disease Specificity",
+
+  "comparison_diseases": [
+    "Diabetes mellitus",
+    "Heart failure",
+    "Liver disease"
+  ],
+
+  "specificity_analysis": {
+    "ckd_specific_markers": [
+      "Cystatin C",
+      "Uromodulin",
+      "SDMA",
+      "Indoxyl sulfate",
+      "p-Cresyl sulfate",
+      "FGF-23",
+      "Klotho",
+      "KIM-1",
+      "NGAL"
+    ],
+    "shared_with_diabetes": ["Creatinine", "TMAO", "ADMA"],
+    "shared_with_heart_failure": ["PTH", "FGF-23", "Beta-2 microglobulin"],
+    "shared_with_liver": ["Kynurenine"]
+  },
+
+  "specificity_score": 0.75,
+  "interpretation": "75% of top 20 markers are CKD-specific or CKD-primary",
+
+  "quality_gate": {
+    "gate_id": "H2_QG",
+    "criterion": "cross_disease_specificity >= 0.70",
+    "value": 0.75,
+    "threshold": 0.70,
+    "status": "PASSED",
+    "severity": "WARNING"
+  }
+}

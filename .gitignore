@@ -1,0 +1,51 @@
+# Environment and secrets
+.env
+.env.*
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large data files
+*.h5
+*.hdf5
+*.h5ad
+*.pkl
+*.pickle
+*.parquet
+*.feather
+
+# API cache
+api_cache/
+cache/
+*.cache
+
+# Logs
+*.log
+
+# Large run outputs (uncomment if runs get large)
+# runs/

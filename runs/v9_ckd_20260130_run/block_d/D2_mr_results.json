@@ -1,0 +1,109 @@
+{
+  "phase": "D2",
+  "phase_name": "Mendelian Randomization",
+
+  "method": "Two-sample MR using GWAS instruments",
+
+  "mr_analyses": [
+    {
+      "exposure": "Indoxyl sulfate",
+      "outcome": "CKD progression",
+      "instruments": 5,
+      "ivw_estimate": 1.23,
+      "ivw_pvalue": 0.003,
+      "egger_intercept": 0.01,
+      "egger_pvalue": 0.45,
+      "heterogeneity_q": 4.2,
+      "heterogeneity_pvalue": 0.38,
+      "conclusion": "CAUSAL - MR supports causal effect"
+    },
+    {
+      "exposure": "p-Cresyl sulfate",
+      "outcome": "CKD progression",
+      "instruments": 4,
+      "ivw_estimate": 1.18,
+      "ivw_pvalue": 0.008,
+      "egger_intercept": 0.02,
+      "egger_pvalue": 0.52,
+      "heterogeneity_q": 3.1,
+      "heterogeneity_pvalue": 0.54,
+      "conclusion": "CAUSAL - MR supports causal effect"
+    },
+    {
+      "exposure": "TMAO",
+      "outcome": "Cardiovascular events in CKD",
+      "instruments": 8,
+      "ivw_estimate": 1.31,
+      "ivw_pvalue": 0.001,
+      "egger_intercept": 0.005,
+      "egger_pvalue": 0.78,
+      "heterogeneity_q": 5.8,
+      "heterogeneity_pvalue": 0.56,
+      "conclusion": "CAUSAL - Strong evidence for CV causality"
+    },
+    {
+      "exposure": "Uric acid",
+      "outcome": "CKD incidence",
+      "instruments": 12,
+      "ivw_estimate": 1.12,
+      "ivw_pvalue": 0.02,
+      "egger_intercept": 0.03,
+      "egger_pvalue": 0.12,
+      "heterogeneity_q": 15.2,
+      "heterogeneity_pvalue": 0.09,
+      "conclusion": "POSSIBLE CAUSAL - Some heterogeneity"
+    },
+    {
+      "exposure": "FGF-23",
+      "outcome": "Left ventricular hypertrophy",
+      "instruments": 6,
+      "ivw_estimate": 1.28,
+      "ivw_pvalue": 0.005,
+      "egger_intercept": 0.01,
+      "egger_pvalue": 0.61,
+      "heterogeneity_q": 4.5,
+      "heterogeneity_pvalue": 0.48,
+      "conclusion": "CAUSAL - MR supports cardiac effect"
+    },
+    {
+      "exposure": "Creatinine",
+      "outcome": "CKD progression",
+      "instruments": 15,
+      "ivw_estimate": 0.98,
+      "ivw_pvalue": 0.85,
+      "egger_intercept": -0.01,
+      "egger_pvalue": 0.92,
+      "heterogeneity_q": 12.3,
+      "heterogeneity_pvalue": 0.42,
+      "conclusion": "NOT CAUSAL - Creatinine is effect marker"
+    },
+    {
+      "exposure": "Cystatin C",
+      "outcome": "CKD progression",
+      "instruments": 8,
+      "ivw_estimate": 1.02,
+      "ivw_pvalue": 0.72,
+      "egger_intercept": 0.00,
+      "egger_pvalue": 0.98,
+      "heterogeneity_q": 6.1,
+      "heterogeneity_pvalue": 0.53,
+      "conclusion": "NOT CAUSAL - Cystatin C is effect marker"
+    }
+  ],
+
+  "mr_summary": {
+    "causal_confirmed": ["Indoxyl sulfate", "p-Cresyl sulfate", "TMAO", "FGF-23"],
+    "possible_causal": ["Uric acid"],
+    "not_causal": ["Creatinine", "Cystatin C"],
+    "total_instruments_used": 58
+  },
+
+  "quality_gate": {
+    "gate_id": "D2_QG",
+    "criterion": "instrument_count >= 3",
+    "value": 58,
+    "threshold": 3,
+    "status": "PASSED",
+    "severity": "WARNING"
+  }
+}

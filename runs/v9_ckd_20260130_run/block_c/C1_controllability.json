@@ -1,0 +1,42 @@
+{
+  "phase": "C1",
+  "phase_name": "Network Controllability Analysis",
+  "v9_innovation": true,
+
+  "method": "Liu et al. structural controllability via maximum bipartite matching",
+
+  "network_statistics": {
+    "total_nodes": 2156,
+    "total_edges": 4892,
+    "node_types": {
+      "metabolites": 1890,
+      "enzymes": 266
+    }
+  },
+
+  "controllability_results": {
+    "driver_nodes_count": 412,
+    "driver_fraction": 0.191,
+    "interpretation": "Network is moderately controllable (19.1% driver nodes needed)"
+  },
+
+  "top_driver_nodes": [
+    {"node": "ATP", "type": "metabolite", "control_centrality": 0.92},
+    {"node": "NAD+", "type": "metabolite", "control_centrality": 0.89},
+    {"node": "NADH", "type": "metabolite", "control_centrality": 0.87},
+    {"node": "Glutamate", "type": "metabolite", "control_centrality": 0.85},
+    {"node": "Pyruvate", "type": "metabolite", "control_centrality": 0.83},
+    {"node": "OAT1 (SLC22A6)", "type": "enzyme", "control_centrality": 0.81},
+    {"node": "α-Ketoglutarate", "type": "metabolite", "control_centrality": 0.79},
+    {"node": "Oxaloacetate", "type": "metabolite", "control_centrality": 0.77}
+  ],
+
+  "quality_gate": {
+    "gate_id": "C1_QG",
+    "criterion": "driver_fraction <= 0.30",
+    "value": 0.191,
+    "threshold": 0.30,
+    "status": "PASSED",
+    "severity": "WARNING"
+  }
+}

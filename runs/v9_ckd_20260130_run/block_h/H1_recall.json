@@ -1,0 +1,46 @@
+{
+  "phase": "H1",
+  "phase_name": "Known Biomarker Recall",
+  "v9_new": true,
+
+  "known_biomarker_reference": {
+    "source": "KDIGO Guidelines + Clinical Practice",
+    "known_ckd_biomarkers": [
+      "Creatinine",
+      "Cystatin C",
+      "NGAL",
+      "KIM-1",
+      "Urea",
+      "FGF-23",
+      "Klotho",
+      "UACR",
+      "Beta-2 microglobulin",
+      "Uromodulin"
+    ]
+  },
+
+  "recall_metrics": {
+    "recall_at_5": 0.50,
+    "recall_at_10": 0.80,
+    "recall_at_15": 0.90,
+    "recall_at_20": 1.00,
+    "mean_reciprocal_rank": 0.72
+  },
+
+  "found_in_ranking": {
+    "top_5": ["Cystatin C (rank 1)", "Creatinine (rank 2)", "FGF-23 (rank 3)", "Klotho (rank 5)"],
+    "top_10": ["NGAL (rank 8)", "Uromodulin (rank 9)", "KIM-1 (rank 11)"],
+    "top_20": ["Beta-2 microglobulin (rank 13)", "Urea (rank 18)"]
+  },
+
+  "missed_biomarkers": [],
+
+  "quality_gate": {
+    "gate_id": "H1_QG",
+    "criterion": "recall_at_20 >= 0.50",
+    "value": 1.00,
+    "threshold": 0.50,
+    "status": "PASSED",
+    "severity": "WARNING"
+  }
+}

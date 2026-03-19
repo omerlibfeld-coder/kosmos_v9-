@@ -1,0 +1,29 @@
+{
+  "phase": "F3",
+  "phase_name": "Evidence Classification",
+
+  "evidence_strength_summary": {
+    "STRONG": {
+      "count": 8,
+      "markers": ["Creatinine", "Cystatin C", "FGF-23", "NGAL", "Klotho", "PTH", "Beta-2 microglobulin", "Urea"],
+      "criteria": "Meta-analyses, RCTs, or >1000 publications"
+    },
+    "MODERATE": {
+      "count": 9,
+      "markers": ["KIM-1", "Indoxyl sulfate", "p-Cresyl sulfate", "TMAO", "SDMA", "Uromodulin", "ADMA", "Uric acid", "Phosphate"],
+      "criteria": "Cohort studies, 100-1000 publications"
+    },
+    "WEAK": {
+      "count": 3,
+      "markers": ["Kynurenine", "Quinolinic acid", "Hippuric acid"],
+      "criteria": "Basic science, <100 publications"
+    }
+  },
+
+  "clinical_validation_status": {
+    "FDA_approved_diagnostics": ["Creatinine", "Cystatin C", "Urea", "PTH", "Phosphate"],
+    "clinical_guideline_recommended": ["Creatinine", "Cystatin C", "PTH", "Phosphate", "FGF-23"],
+    "emerging_biomarkers": ["NGAL", "KIM-1", "Klotho", "Uromodulin"],
+    "research_stage": ["Indoxyl sulfate", "p-Cresyl sulfate", "TMAO", "SDMA"]
+  }
+}

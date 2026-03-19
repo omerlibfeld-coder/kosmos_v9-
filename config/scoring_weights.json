@@ -1,0 +1,98 @@
+{
+  "version": "9.0",
+  "description": "Seven-Factor Evidence Scoring Weights for KOSMOS V9",
+
+  "formula": "V9_SCORE = C×0.15 + L×0.20 + E×0.15 + G×0.10 + Cl×0.10 + O×0.20 + Ca×0.10",
+
+  "weights": {
+    "computational": {
+      "weight": 0.15,
+      "description": "FBA flux predictions, butterfly scores, control coefficients",
+      "sources": ["Block B metabolic modeling", "Network topology analysis"]
+    },
+    "literature": {
+      "weight": 0.20,
+      "description": "Publication count, citations, evidence strength",
+      "sources": ["PubMed", "bioRxiv", "Europe PMC"]
+    },
+    "experimental": {
+      "weight": 0.15,
+      "description": "Validation in metabolomics studies, clinical studies",
+      "sources": ["GEO", "MetaboLights", "Clinical trials"]
+    },
+    "genetic": {
+      "weight": 0.10,
+      "description": "GWAS associations, mQTL evidence, fine-mapping",
+      "sources": ["GWAS Catalog", "OpenGWAS", "Fine-mapping"]
+    },
+    "clinical": {
+      "weight": 0.10,
+      "description": "Existing assays, FDA approval, clinical utility",
+      "sources": ["LOINC", "ChEMBL", "Clinical guidelines"]
+    },
+    "observability": {
+      "weight": 0.20,
+      "description": "V9 INNOVATION: Control-theoretic sensor node status",
+      "sources": ["Block C observability analysis"],
+      "v9_new": true
+    },
+    "causality": {
+      "weight": 0.10,
+      "description": "V9 INNOVATION: Causal classification from PC/MR",
+      "sources": ["Block D causal inference"],
+      "v9_new": true
+    }
+  },
+
+  "penalties": {
+    "confounded": {
+      "value": -20,
+      "condition": "causal_classification == 'CONFOUNDED'",
+      "rationale": "Confounded markers may show spurious associations"
+    },
+    "microbiome_only": {
+      "value": -10,
+      "condition": "origin == 'MICROBIOME_ONLY'",
+      "rationale": "Gut-only metabolites have variable host relevance"
+    },
+    "no_transport": {
+      "value": -15,
+      "condition": "transport_mechanism == null",
+      "rationale": "Cannot verify blood detectability mechanism"
+    },
+    "high_uncertainty": {
+      "value": "scaled",
+      "condition": "confidence_interval > 0.3",
+      "rationale": "Wide uncertainty reduces reliability"
+    }
+  },
+
+  "tiers": {
+    "VALIDATED": {
+      "min_score": 80,
+      "description": "Strong multi-modal evidence, ready for clinical translation"
+    },
+    "HIGH": {
+      "min_score": 60,
+      "description": "Good evidence, suitable for research panels"
+    },
+    "MEDIUM": {
+      "min_score": 40,
+      "description": "Moderate evidence, requires additional validation"
+    },
+    "LOW": {
+      "min_score": 20,
+      "description": "Limited evidence, exploratory candidates"
+    },
+    "NOVEL": {
+      "min_score": 0,
+      "description": "Computationally predicted, minimal existing evidence"
+    }
+  },
+
+  "normalization": {
+    "method": "min_max",
+    "range": [0, 100],
+    "missing_value_handling": "use_prior_mean"
+  }
+}

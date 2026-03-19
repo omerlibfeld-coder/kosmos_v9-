@@ -1,0 +1,26 @@
+{
+  "block": "E",
+  "name": "Blood Transport & Detectability",
+  "disease": "Chronic Kidney Disease",
+  "timestamp": "2026-01-30T10:40:00Z",
+
+  "phases_completed": ["E1", "E2", "E3"],
+
+  "summary": {
+    "candidates_tested": 89,
+    "blood_validated": 78,
+    "host_only": 15,
+    "gut_derived": 4
+  },
+
+  "quality_gates": {
+    "E1": {"status": "PASSED", "value": 78, "threshold": 20}
+  },
+
+  "key_findings": [
+    "78 of 89 candidates validated as blood-detectable",
+    "15 markers are HOST_ONLY (no microbiome confounding)",
+    "4 key uremic toxins are GUT_DERIVED (dietary/microbiome influence)",
+    "All top 20 candidates have established clinical assays"
+  ]
+}

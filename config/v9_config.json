@@ -1,0 +1,54 @@
+{
+  "version": "9.0",
+  "pipeline_name": "KOSMOS V9 Biomarker Discovery",
+  "blocks": ["A", "B", "C", "D", "E", "F", "G", "H"],
+  "total_phases": 23,
+
+  "block_definitions": {
+    "A": {"name": "Disease Resolution", "phases": ["A1", "A2", "A3"]},
+    "B": {"name": "Metabolic Modeling", "phases": ["B1", "B2", "B3", "B4", "B5", "B6"]},
+    "C": {"name": "Control Theory", "phases": ["C1", "C2", "C3"], "v9_new": true},
+    "D": {"name": "Causal Inference", "phases": ["D1", "D2", "D3"], "v9_new": true},
+    "E": {"name": "Blood Transport", "phases": ["E1", "E2", "E3"]},
+    "F": {"name": "Evidence Integration", "phases": ["F1", "F2", "F3"]},
+    "G": {"name": "Seven-Factor Scoring", "phases": ["G1", "G2", "G3", "G4"], "v9_enhanced": true},
+    "H": {"name": "Validation Engine", "phases": ["H1", "H2", "H3"], "v9_new": true}
+  },
+
+  "agents": {
+    "PATHFINDER": "Pathway Analysis",
+    "FLUX": "Metabolic Modeling",
+    "SENSOR": "Control Theory",
+    "CAUSAL": "Causal Inference",
+    "LITERATURE": "Knowledge Mining",
+    "TRANSPORT": "Blood Detectability",
+    "STRUCTURE": "Molecular Analysis",
+    "VALIDATE": "Quality Assurance",
+    "INTEGRATE": "Multi-Omics",
+    "ML": "Machine Learning"
+  },
+
+  "context_management": {
+    "anchor_size_tokens": 2000,
+    "block_summary_max_tokens": 2000,
+    "memory_anchors": [
+      "disease_definition",
+      "top_20_candidates",
+      "critical_findings",
+      "quality_gate_status"
+    ]
+  },
+
+  "api_settings": {
+    "timeout_seconds": 30,
+    "max_retries": 3,
+    "cache_enabled": true,
+    "cache_ttl_hours": 24
+  },
+
+  "output_files": {
+    "unified_results": "KOSMOS_V9_UNIFIED_RESULTS.json",
+    "execution_log": "EXECUTION_LOG.md",
+    "biomarker_panels": "BIOMARKER_PANELS_AND_DISEASE_STATE.md"
+  }
+}

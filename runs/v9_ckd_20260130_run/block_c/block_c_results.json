@@ -1,0 +1,36 @@
+{
+  "block": "C",
+  "name": "Control Theory (V9 CORE INNOVATION)",
+  "disease": "Chronic Kidney Disease",
+  "timestamp": "2026-01-30T10:25:00Z",
+
+  "phases_completed": ["C1", "C2", "C3"],
+
+  "summary": {
+    "network_nodes": 2156,
+    "driver_nodes": 412,
+    "driver_fraction": 0.191,
+    "sensor_nodes": 387,
+    "optimal_panel_size": 7,
+    "panel_observability": 0.92
+  },
+
+  "quality_gates": {
+    "C1": {"status": "PASSED", "value": 0.191, "threshold": 0.30},
+    "C2": {"status": "PASSED", "value": 0.92, "threshold": 0.90}
+  },
+
+  "v9_innovations_applied": {
+    "structural_controllability": true,
+    "observability_gramian": true,
+    "greedy_panel_design": true
+  },
+
+  "key_findings": [
+    "Network controllability: 19.1% driver nodes (moderately controllable)",
+    "Observability analysis identified 387 sensor nodes",
+    "7-marker panel achieves 92% disease state observability",
+    "Optimal panel combines GFR markers + uremic toxins + CKD-MBD markers",
+    "SDMA identified as pure renal clearance marker (high observability)"
+  ]
+}

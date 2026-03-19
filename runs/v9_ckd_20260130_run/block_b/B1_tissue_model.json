@@ -1,0 +1,39 @@
+{
+  "phase": "B1",
+  "phase_name": "Context-Specific Model Extraction",
+
+  "base_model": "Recon3D (Human Metabolic Reconstruction)",
+  "target_tissue": "kidney",
+
+  "model_statistics": {
+    "original_reactions": 13543,
+    "original_metabolites": 4140,
+    "original_genes": 2248,
+    "tissue_specific_reactions": 3847,
+    "tissue_specific_metabolites": 2156,
+    "tissue_specific_genes": 892
+  },
+
+  "extraction_method": {
+    "algorithm": "GIMME (Gene Inactivity Moderated by Metabolism and Expression)",
+    "expression_source": "GTEx kidney cortex",
+    "threshold": "FPKM > 1"
+  },
+
+  "essential_tasks_verified": [
+    "ATP synthesis",
+    "Gluconeogenesis",
+    "Amino acid metabolism",
+    "Urea cycle",
+    "Organic acid transport"
+  ],
+
+  "quality_gate": {
+    "gate_id": "B1_QG",
+    "criterion": "model_quality_check",
+    "value": true,
+    "threshold": true,
+    "status": "PASSED",
+    "severity": "CRITICAL"
+  }
+}

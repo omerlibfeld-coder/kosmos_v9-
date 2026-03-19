@@ -1,0 +1,38 @@
+{
+  "block": "G",
+  "name": "Seven-Factor ML Scoring (V9 ENHANCED)",
+  "disease": "Chronic Kidney Disease",
+  "timestamp": "2026-01-30T10:50:00Z",
+
+  "phases_completed": ["G1", "G2", "G3"],
+
+  "summary": {
+    "total_scored": 20,
+    "validated_tier": 7,
+    "high_tier": 10,
+    "medium_tier": 3,
+    "causal_markers": 7,
+    "effect_markers": 11,
+    "bidirectional": 2
+  },
+
+  "quality_gates": {
+    "G1": {"status": "PASSED", "criterion": "all_scored"}
+  },
+
+  "top_5_biomarkers": [
+    {"rank": 1, "name": "Cystatin C", "score": 92.4, "tier": "VALIDATED", "causal": "EFFECT"},
+    {"rank": 2, "name": "Creatinine", "score": 91.2, "tier": "VALIDATED", "causal": "EFFECT"},
+    {"rank": 3, "name": "FGF-23", "score": 88.6, "tier": "VALIDATED", "causal": "CAUSAL"},
+    {"rank": 4, "name": "Indoxyl sulfate", "score": 85.2, "tier": "VALIDATED", "causal": "CAUSAL"},
+    {"rank": 5, "name": "Klotho", "score": 84.8, "tier": "VALIDATED", "causal": "BIDIRECTIONAL"}
+  ],
+
+  "key_findings": [
+    "7 biomarkers achieved VALIDATED tier (score ≥80)",
+    "Cystatin C ranks #1 overall due to high observability + clinical utility",
+    "FGF-23 is highest-scoring CAUSAL marker (score 88.6)",
+    "Indoxyl sulfate ranks #4 - highest observability among uremic toxins",
+    "V9 scoring elevates observability-contributing markers"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "phase": "A3",
+  "phase_name": "Crosstalk-Aware Pathway Discovery",
+
+  "total_pathways": 47,
+
+  "top_pathways": [
+    {
+      "id": "hsa04966",
+      "name": "Collecting duct acid secretion",
+      "source": "KEGG",
+      "gene_count": 28,
+      "relevance_score": 0.95
+    },
+    {
+      "id": "hsa04960",
+      "name": "Aldosterone-regulated sodium reabsorption",
+      "source": "KEGG",
+      "gene_count": 35,
+      "relevance_score": 0.93
+    },
+    {
+      "id": "hsa04614",
+      "name": "Renin-angiotensin system",
+      "source": "KEGG",
+      "gene_count": 23,
+      "relevance_score": 0.91
+    },
+    {
+      "id": "hsa04064",
+      "name": "NF-kappa B signaling pathway",
+      "source": "KEGG",
+      "gene_count": 95,
+      "relevance_score": 0.89
+    },
+    {
+      "id": "hsa04350",
+      "name": "TGF-beta signaling pathway",
+      "source": "KEGG",
+      "gene_count": 84,
+      "relevance_score": 0.88
+    },
+    {
+      "id": "hsa00330",
+      "name": "Arginine and proline metabolism",
+      "source": "KEGG",
+      "gene_count": 44,
+      "relevance_score": 0.86
+    },
+    {
+      "id": "hsa00380",
+      "name": "Tryptophan metabolism",
+      "source": "KEGG",
+      "gene_count": 40,
+      "relevance_score": 0.85
+    },
+    {
+      "id": "hsa04151",
+      "name": "PI3K-Akt signaling pathway",
+      "source": "KEGG",
+      "gene_count": 354,
+      "relevance_score": 0.84
+    },
+    {
+      "id": "hsa04933",
+      "name": "AGE-RAGE signaling pathway in diabetic complications",
+      "source": "KEGG",
+      "gene_count": 100,
+      "relevance_score": 0.83
+    },
+    {
+      "id": "hsa00910",
+      "name": "Nitrogen metabolism",
+      "source": "KEGG",
+      "gene_count": 17,
+      "relevance_score": 0.82
+    },
+    {
+      "id": "hsa04978",
+      "name": "Mineral absorption",
+      "source": "KEGG",
+      "gene_count": 45,
+      "relevance_score": 0.81
+    },
+    {
+      "id": "hsa00220",
+      "name": "Arginine biosynthesis",
+      "source": "KEGG",
+      "gene_count": 21,
+      "relevance_score": 0.80
+    }
+  ],
+
+  "pathway_crosstalk": [
+    {"pathway1": "TGF-beta signaling", "pathway2": "PI3K-Akt signaling", "shared_genes": 12, "crosstalk_score": 0.78},
+    {"pathway1": "RAAS", "pathway2": "Aldosterone-regulated sodium reabsorption", "shared_genes": 8, "crosstalk_score": 0.85},
+    {"pathway1": "NF-kappa B signaling", "pathway2": "AGE-RAGE signaling", "shared_genes": 15, "crosstalk_score": 0.72}
+  ],
+
+  "quality_gate": {
+    "gate_id": "A3_QG",
+    "criterion": "pathway_count >= 10",
+    "value": 47,
+    "threshold": 10,
+    "status": "PASSED",
+    "severity": "WARNING"
+  }
+}
